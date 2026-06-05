@@ -1,0 +1,62 @@
+@font-text: Roboto, sans-serif;
+@font-title: Lobster, cursive; 
+@color-text: #fff;
+@colo-bg: #eb3b5a;
+@color-btn-text: #000;
+@color-btn: #f7b731;
+
+body {
+    background-color: @colo-bg;
+    font-family: @font-text;
+    color: @color-text;
+}
+
+h1 {
+    font-family: @font-title;
+    font-size: 3em;
+}
+
+main {
+    max-width: 960px;
+    width: 100%;
+    margin: 0 auto;
+    font-size: 2em;
+    text-align: center;
+}
+
+button {
+    padding: 16px;
+    cursor: pointer;
+    font-family: @font-text;
+    font-weight: bold;
+    font-size: 1.3em;
+    margin-top: 16px;
+    border-radius: 8px;
+    background-color: @color-btn;
+    color: @color-btn-text;
+}
+
+input {
+    display: block;
+    margin: 16px auto 0;
+    font-size: 2em;
+    max-width: 120px;
+    border: none;
+    background-color: transparent;
+    text-align: center;
+    color: @color-text;
+    border-bottom: 10px solid @color-text;
+}
+
+.resultado {
+    padding: 16px;
+    margin-top: 120px;
+    border: 8px dotted @color-text;
+    display: none;
+    
+    span {
+        font-weight: bold;
+        font-size: 3em;
+        display: block;
+    }
+}
